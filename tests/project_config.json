@@ -1,0 +1,12 @@
+{
+  "manga_path": "tests/sample_manga/",
+  "output_dir": "tests/output/",
+  "audio_settings": {
+    "voice": "default",
+    "speed": 1.0
+  },
+  "art_settings": {
+    "style": "manga",
+    "color_palette": "default"
+  }
+}

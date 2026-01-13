@@ -1,0 +1,50 @@
+{
+  "hardware": {
+    "nvme_path": "/mnt/nvme",
+    "swap_size_gb": 16,
+    "vram_limit_gb": 8
+  },
+  "models": {
+    "sdxl_turbo": {
+      "path": "models_nvme/sdxl_turbo",
+      "quantized": true
+    },
+    "controlnet_lineart": {
+      "path": "models_nvme/controlnet_lineart",
+      "strength": 1.0
+    },
+    "yolov11_seg": {
+      "path": "models_nvme/yolov11_seg",
+      "precision": "int8"
+    },
+    "sam": {
+      "path": "models_nvme/sam"
+    },
+    "lama": {
+      "path": "models_nvme/lama"
+    },
+    "piper_tts": {
+      "path": "models_nvme/piper_tts"
+    },
+    "rvc": {
+      "path": "models_nvme/rvc_voices"
+    },
+    "audioldm": {
+      "path": "models_nvme/audioldm"
+    },
+    "real_esrgan": {
+      "path": "models_nvme/real_esrgan",
+      "scale": 4
+    }
+  },
+  "processing": {
+    "batch_size": 1,
+    "max_resolution": "4K",
+    "output_format": "mp4"
+  },
+  "paths": {
+    "manga_library": "data/manga_library",
+    "output_dir": "output",
+    "logs_dir": "logs"
+  }
+}

@@ -1,0 +1,19 @@
+torch>=2.0.0
+torchvision
+torchaudio
+streamlit
+ultralytics  # For YOLOv11
+segment-anything
+lama-cleaner
+diffusers  # For SDXL
+controlnet-aux
+transformers
+moviepy
+ffmpeg-python
+piper-tts
+rvc-python
+audioldm
+opencv-python
+scikit-image  # For histogram matching
+networkx  # For DAG solver
+pytesseract  # For OCR
